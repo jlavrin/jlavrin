@@ -7,4 +7,4 @@
 ---
 
 ### 🔗 Featured Project
-Check out my work here 👉 [Nextjs self-hosted dockerfile config](https://github.com/jlavrin/nextjs-docker)
+👉 [Nextjs self-hosted dockerfile config](https://github.com/jlavrin/nextjs-docker)
